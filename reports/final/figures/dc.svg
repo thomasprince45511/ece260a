@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='620' height='180' viewBox='0 0 620 180'><defs><marker id='arr' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z'/></marker></defs><rect width='620' height='180' fill='white'/><text x='30' y='43' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>a</text>
+<polyline points='42,38 78,38' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<rect x='80' y='20' width='60' height='36' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<polyline points='104.0,56 110.0,49 116.0,56' fill='none' stroke='black'/>
+<text x='110.0' y='41.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>ar</text>
+<polyline points='140,38 178,38' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<rect x='180' y='20' width='60' height='36' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<polyline points='204.0,56 210.0,49 216.0,56' fill='none' stroke='black'/>
+<text x='210.0' y='41.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>br</text>
+<polyline points='240,38 278,38' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<rect x='280' y='20' width='60' height='36' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<polyline points='304.0,56 310.0,49 316.0,56' fill='none' stroke='black'/>
+<text x='310.0' y='41.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>cr</text>
+<polyline points='340,38 378,38' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<rect x='380' y='20' width='60' height='36' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<polyline points='404.0,56 410.0,49 416.0,56' fill='none' stroke='black'/>
+<text x='410.0' y='41.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>dr</text>
+<rect x='80' y='100' width='360' height='40' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<text x='260.0' y='125.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>ar + br + cr + dr  (built by DC)</text>
+<polyline points='110,56 110,98' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<polyline points='210,56 210,98' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<polyline points='310,56 310,98' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<polyline points='410,56 410,98' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<polyline points='440,120 468,120' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<rect x='470' y='102' width='60' height='36' rx='0' fill='white' stroke='black' stroke-width='1.5'/>
+<polyline points='494.0,138 500.0,131 506.0,138' fill='none' stroke='black'/>
+<text x='500.0' y='123.0' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='middle' font-weight='normal'>s</text>
+<polyline points='530,120 570,120' fill='none' stroke='black' stroke-width='1.5' marker-end='url(#arr)'/>
+<text x='585' y='125' font-family='Helvetica, Arial, sans-serif' font-size='14' text-anchor='start' font-weight='normal'>s</text></svg>

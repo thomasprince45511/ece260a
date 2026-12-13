@@ -3,12 +3,15 @@
 // change parameter w to experiment wih wider operand vectors, such as 16 bits
 module project_tb2_u;
   parameter           w     = 16;
+  parameter           EXTRA_LAT = 0;    // 1 for fir4_pipe2: its pipeline register adds one cycle
   logic               clk   = 'b0,			          
                       reset = 'b1;	  // active high
   logic  [w-1:0] a; 	              // unsigned operands
   wire   [w+1:0] s;                   // sum output from DUT
   wire signed[w+2:0] dif1;   	      // diff. between theoretical and actual rums
   logic	 [w+1:0] s_b1;    	          // "golden" sum output
+  logic  [w+1:0] s_b2;                // golden output delayed one cycle (for EXTRA_LAT = 1)
+  wire   [w+1:0] s_exp = EXTRA_LAT ? s_b2 : s_b1;  // golden value the DUT is compared against
   logic  [w-1:0] ar, 				  // delays of input a -- parallels actual pipeline
                  br,				  //   in DUT
                  cr,
@@ -17,7 +20,10 @@ module project_tb2_u;
 // device under test goes here
 // choose "tree," "cascade," "CSA," or other topology
   fir4rca_u #(.w(w)) f1(.*);
-//  fir4c_fig11_42 #(.w(w)) f1(.*);
+//  fir4_csa   #(.w(w)) f1(.*);
+//  fir4_dadda #(.w(w)) f1(.*);
+//  fir4_dc    #(.w(w)) f1(.*);
+//  fir4_pipe2 #(.w(w)) f1(.*);     // also set EXTRA_LAT = 1
 
   always begin			           	  // tick ... tock 
     #5ns clk = 'b1;
@@ -30,7 +36,7 @@ module project_tb2_u;
     #10ns reset = '0;
 	for(int i = 0; i < 25; i++) begin
 	  a   = $random;// 2**(i/4);//$random;
-	  #8ns $displayh(a,,,,,s,,,,s_b1,,,,dif1);
+	  #8ns $displayh(a,,,,,s,,,,s_exp,,,,dif1);
 	  #2ns;
 	end  
     #50ns $stop;
@@ -43,6 +49,7 @@ module project_tb2_u;
 	  cr  <= 'b0;
 	  dr  <= 'b0;
 	  s_b1<= 'b0;
+	  s_b2<= 'b0;
 	end  :rst
 	else begin :run
       ar  <= a;						  // match DUT's input pipe reg. delay
@@ -50,9 +57,10 @@ module project_tb2_u;
       cr  <= br;
       dr  <= cr;
       s_b1 <= ar+br+cr+dr;			 // purely behavioral description of function
+      s_b2 <= s_b1;					 // one more cycle, to match a 2-stage pipeline
     end :run
 
-  assign dif1 = s - s_b1;
+  assign dif1 = s - s_exp;
 endmodule
 
 
