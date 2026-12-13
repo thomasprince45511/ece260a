@@ -3,7 +3,7 @@
 Report : qor
 Design : fir4_pipe2
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 22:58:54 2026
+Date   : Sat Dec 12 23:09:06 2026
 ****************************************
 
 
@@ -25,12 +25,12 @@ Date   : Sat Dec 12 22:58:54 2026
   -----------------------------------
   Hierarchical Cell Count:          0
   Hierarchical Port Count:          0
-  Leaf Cell Count:                371
-  Buf/Inv Cell Count:              44
+  Leaf Cell Count:                393
+  Buf/Inv Cell Count:              51
   Buf Cell Count:                   0
-  Inv Cell Count:                  44
+  Inv Cell Count:                  51
   CT Buf/Inv Cell Count:            0
-  Combinational Cell Count:       255
+  Combinational Cell Count:       277
   Sequential Cell Count:          116
   Macro Count:                      0
   -----------------------------------
@@ -38,21 +38,21 @@ Date   : Sat Dec 12 22:58:54 2026
 
   Area
   -----------------------------------
-  Combinational Area:      664.920014
+  Combinational Area:      655.920017
   Noncombinational Area:   793.440018
-  Buf/Inv Area:             47.520002
+  Buf/Inv Area:             55.080002
   Total Buffer Area:             0.00
-  Total Inverter Area:          47.52
+  Total Inverter Area:          55.08
   Macro/Black Box Area:      0.000000
   Net Area:                  0.000000
   -----------------------------------
-  Cell Area:              1458.360031
-  Design Area:            1458.360031
+  Cell Area:              1449.360035
+  Design Area:            1449.360035
 
 
   Design Rules
   -----------------------------------
-  Total Number of Nets:           404
+  Total Number of Nets:           426
   Nets With Violations:             0
   Max Trans Violations:             0
   Max Cap Violations:               0
@@ -63,12 +63,12 @@ Date   : Sat Dec 12 22:58:54 2026
 
   Compile CPU Statistics
   -----------------------------------------
-  Resource Sharing:                    0.14
-  Logic Optimization:                  0.34
-  Mapping Optimization:                1.41
+  Resource Sharing:                    0.09
+  Logic Optimization:                  0.36
+  Mapping Optimization:                1.33
   -----------------------------------------
-  Overall Compile Time:                9.66
-  Overall Compile Wall Clock Time:    10.03
+  Overall Compile Time:                9.53
+  Overall Compile Wall Clock Time:     9.88
 
   --------------------------------------------------------------------
 

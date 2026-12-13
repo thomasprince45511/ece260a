@@ -8,7 +8,7 @@ Report : power
         -analysis_effort low
 Design : fir4_pipe2
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 22:58:54 2026
+Date   : Sat Dec 12 23:09:06 2026
 ****************************************
 
 
@@ -34,12 +34,12 @@ Power-specific unit information :
     Leakage Power Units = 1nW
 
 
-  Cell Internal Power  =  52.0471 uW   (90%)
-  Net Switching Power  =   5.6484 uW   (10%)
+  Cell Internal Power  =  51.7012 uW   (90%)
+  Net Switching Power  =   5.7173 uW   (10%)
                          ---------
-Total Dynamic Power    =  57.6954 uW  (100%)
+Total Dynamic Power    =  57.4185 uW  (100%)
 
-Cell Leakage Power     =  10.1882 uW
+Cell Leakage Power     =   9.9539 uW
 
 Information: report_power power group summary does not include estimated clock tree power. (PWR-789)
 
@@ -51,8 +51,8 @@ memory             0.0000            0.0000            0.0000            0.0000 
 black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
 clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
 register           0.0000            0.0000            0.0000            0.0000  (   0.00%)
-sequential     4.6711e-02        2.5995e-03        6.4354e+03        5.5746e-02  (  82.12%)
-combinational  5.3362e-03        3.0488e-03        3.7527e+03        1.2138e-02  (  17.88%)
+sequential     4.6712e-02        2.6274e-03        6.4354e+03        5.5775e-02  (  82.79%)
+combinational  4.9892e-03        3.0899e-03        3.5184e+03        1.1597e-02  (  17.21%)
 --------------------------------------------------------------------------------------------------
-Total          5.2047e-02 mW     5.6484e-03 mW     1.0188e+04 nW     6.7884e-02 mW
+Total          5.1701e-02 mW     5.7173e-03 mW     9.9539e+03 nW     6.7372e-02 mW
 1
