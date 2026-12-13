@@ -3,7 +3,7 @@
 Report : area
 Design : fir4_dadda
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 23:00:51 2026
+Date   : Sat Dec 12 23:29:30 2026
 ****************************************
 
 Information: Updating design information... (UID-85)
@@ -12,20 +12,20 @@ Library(s) Used:
     tcbn65gpluswc (File: /home/linux/ieng6/ECE260A_FA26_001/public/lab3_setup/libraries/db/tcbn65gpluswc.db)
 
 Number of ports:                           36
-Number of nets:                           279
-Number of cells:                          215
-Number of combinational cells:            133
+Number of nets:                           749
+Number of cells:                          731
+Number of combinational cells:            649
 Number of sequential cells:                82
 Number of macros/black boxes:               0
-Number of buf/inv:                          2
-Number of references:                       8
+Number of buf/inv:                        197
+Number of references:                      64
 
-Combinational area:                600.120007
-Buf/Inv area:                        2.160000
-Noncombinational area:             560.880013
+Combinational area:               1461.240017
+Buf/Inv area:                      241.200009
+Noncombinational area:             641.519988
 Macro/Black Box area:                0.000000
 Net Interconnect area:      undefined  (Wire load has zero net area)
 
-Total cell area:                  1161.000020
+Total cell area:                  2102.760005
 Total area:                 undefined
 1

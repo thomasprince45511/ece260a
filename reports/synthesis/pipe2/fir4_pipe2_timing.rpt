@@ -6,15 +6,16 @@ Report : timing
         -max_paths 5
 Design : fir4_pipe2
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 23:09:06 2026
+Date   : Sat Dec 12 23:28:32 2026
 ****************************************
 
 Operating Conditions: WCCOM   Library: tcbn65gpluswc
 Wire Load Model Mode: segmented
 
-  Startpoint: s_reg_17_ (rising edge-triggered flip-flop)
-  Endpoint: s[17] (output port)
-  Path Group: (none)
+  Startpoint: br_reg_10_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ab_r_reg_10_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
@@ -23,17 +24,35 @@ Wire Load Model Mode: segmented
 
   Point                                    Incr       Path
   -----------------------------------------------------------
-  s_reg_17_/CP (DFQD1)                     0.00       0.00 r
-  s_reg_17_/Q (DFQD1)                      0.32       0.32 r
-  s[17] (out)                              0.00       0.32 r
-  data arrival time                                   0.32
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  br_reg_10_/CP (DFQD4)                    0.00       0.00 r
+  br_reg_10_/Q (DFQD4)                     0.12       0.12 f
+  U745/ZN (INVD1)                          0.02       0.14 r
+  U793/ZN (XNR2D1)                         0.09       0.24 r
+  U357/ZN (IND2D0)                         0.05       0.29 r
+  U468/ZN (CKND2D0)                        0.04       0.32 f
+  U795/ZN (AOI21D1)                        0.05       0.37 r
+  U796/Z (OA31D0)                          0.09       0.47 r
+  ab_r_reg_10_/D (DFQD1)                   0.00       0.47 r
+  data arrival time                                   0.47
+
+  clock clk (rise edge)                    0.50       0.50
+  clock network delay (ideal)              0.00       0.50
+  ab_r_reg_10_/CP (DFQD1)                  0.00       0.50 r
+  library setup time                      -0.03       0.47
+  data required time                                  0.47
   -----------------------------------------------------------
-  (Path is unconstrained)
+  data required time                                  0.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
 
 
-  Startpoint: s_reg_16_ (rising edge-triggered flip-flop)
-  Endpoint: s[16] (output port)
-  Path Group: (none)
+  Startpoint: cd_r_reg_14_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s_reg_17_ (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
@@ -42,17 +61,36 @@ Wire Load Model Mode: segmented
 
   Point                                    Incr       Path
   -----------------------------------------------------------
-  s_reg_16_/CP (DFQD1)                     0.00       0.00 r
-  s_reg_16_/Q (DFQD1)                      0.32       0.32 r
-  s[16] (out)                              0.00       0.32 r
-  data arrival time                                   0.32
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  cd_r_reg_14_/CP (DFQD1)                  0.00       0.00 r
+  cd_r_reg_14_/Q (DFQD1)                   0.11       0.11 r
+  U169/ZN (NR2XD0)                         0.04       0.15 f
+  U333/ZN (NR2D0)                          0.08       0.23 r
+  U587/ZN (CKND2D1)                        0.05       0.27 f
+  U588/ZN (NR2XD0)                         0.05       0.32 r
+  U611/ZN (AOI21D2)                        0.03       0.36 f
+  U762/ZN (OAI21D0)                        0.05       0.41 r
+  U763/Z (CKAN2D1)                         0.06       0.47 r
+  s_reg_17_/D (DFQD1)                      0.00       0.47 r
+  data arrival time                                   0.47
+
+  clock clk (rise edge)                    0.50       0.50
+  clock network delay (ideal)              0.00       0.50
+  s_reg_17_/CP (DFQD1)                     0.00       0.50 r
+  library setup time                      -0.03       0.47
+  data required time                                  0.47
   -----------------------------------------------------------
-  (Path is unconstrained)
+  data required time                                  0.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
 
 
-  Startpoint: s_reg_15_ (rising edge-triggered flip-flop)
-  Endpoint: s[15] (output port)
-  Path Group: (none)
+  Startpoint: br_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ab_r_reg_14_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
@@ -61,17 +99,38 @@ Wire Load Model Mode: segmented
 
   Point                                    Incr       Path
   -----------------------------------------------------------
-  s_reg_15_/CP (DFQD1)                     0.00       0.00 r
-  s_reg_15_/Q (DFQD1)                      0.32       0.32 r
-  s[15] (out)                              0.00       0.32 r
-  data arrival time                                   0.32
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  br_reg_7_/CP (DFQD1)                     0.00       0.00 r
+  br_reg_7_/Q (DFQD1)                      0.14       0.14 f
+  U613/ZN (CKND2D1)                        0.04       0.18 r
+  U615/ZN (CKND2D1)                        0.03       0.21 f
+  U617/ZN (NR2XD0)                         0.06       0.27 r
+  U688/ZN (CKND2D2)                        0.04       0.31 f
+  U319/ZN (ND2D1)                          0.03       0.34 r
+  U779/ZN (INVD1)                          0.02       0.36 f
+  U780/ZN (NR2XD1)                         0.02       0.39 r
+  U290/ZN (OAI211D1)                       0.04       0.43 f
+  U784/ZN (NR2XD0)                         0.04       0.47 r
+  ab_r_reg_14_/D (DFQD1)                   0.00       0.47 r
+  data arrival time                                   0.47
+
+  clock clk (rise edge)                    0.50       0.50
+  clock network delay (ideal)              0.00       0.50
+  ab_r_reg_14_/CP (DFQD1)                  0.00       0.50 r
+  library setup time                      -0.03       0.47
+  data required time                                  0.47
   -----------------------------------------------------------
-  (Path is unconstrained)
+  data required time                                  0.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
 
 
-  Startpoint: s_reg_14_ (rising edge-triggered flip-flop)
-  Endpoint: s[14] (output port)
-  Path Group: (none)
+  Startpoint: cr_reg_10_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cd_r_reg_13_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
@@ -80,17 +139,36 @@ Wire Load Model Mode: segmented
 
   Point                                    Incr       Path
   -----------------------------------------------------------
-  s_reg_14_/CP (DFQD1)                     0.00       0.00 r
-  s_reg_14_/Q (DFQD1)                      0.32       0.32 r
-  s[14] (out)                              0.00       0.32 r
-  data arrival time                                   0.32
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  cr_reg_10_/CP (DFQD1)                    0.00       0.00 r
+  cr_reg_10_/Q (DFQD1)                     0.13       0.13 f
+  U339/ZN (ND2D1)                          0.03       0.17 r
+  U291/ZN (ND2D1)                          0.04       0.21 f
+  U575/ZN (NR2XD0)                         0.08       0.29 r
+  U576/ZN (OAI31D1)                        0.06       0.34 f
+  U186/ZN (NR2D1)                          0.04       0.38 r
+  U487/ZN (OAI21D0)                        0.05       0.43 f
+  U486/ZN (NR2D1)                          0.04       0.47 r
+  cd_r_reg_13_/D (DFQD1)                   0.00       0.47 r
+  data arrival time                                   0.47
+
+  clock clk (rise edge)                    0.50       0.50
+  clock network delay (ideal)              0.00       0.50
+  cd_r_reg_13_/CP (DFQD1)                  0.00       0.50 r
+  library setup time                      -0.03       0.47
+  data required time                                  0.47
   -----------------------------------------------------------
-  (Path is unconstrained)
+  data required time                                  0.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
 
 
-  Startpoint: s_reg_13_ (rising edge-triggered flip-flop)
-  Endpoint: s[13] (output port)
-  Path Group: (none)
+  Startpoint: dr_reg_0_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cd_r_reg_5_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
   Path Type: max
 
   Des/Clust/Port     Wire Load Model       Library
@@ -99,12 +177,31 @@ Wire Load Model Mode: segmented
 
   Point                                    Incr       Path
   -----------------------------------------------------------
-  s_reg_13_/CP (DFQD1)                     0.00       0.00 r
-  s_reg_13_/Q (DFQD1)                      0.32       0.32 r
-  s[13] (out)                              0.00       0.32 r
-  data arrival time                                   0.32
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  dr_reg_0_/CP (DFQD2)                     0.00       0.00 r
+  dr_reg_0_/Q (DFQD2)                      0.13       0.13 f
+  U562/ZN (ND2D2)                          0.02       0.16 r
+  U280/ZN (ND2D1)                          0.04       0.19 f
+  U566/ZN (ND2D2)                          0.02       0.22 r
+  U569/ZN (ND2D2)                          0.03       0.25 f
+  U800/ZN (ND2D2)                          0.02       0.27 r
+  U801/ZN (OAI21D1)                        0.03       0.30 f
+  U802/Z (CKXOR2D1)                        0.09       0.39 f
+  U301/ZN (OAI31D1)                        0.06       0.45 r
+  cd_r_reg_5_/D (DFQD4)                    0.00       0.45 r
+  data arrival time                                   0.45
+
+  clock clk (rise edge)                    0.50       0.50
+  clock network delay (ideal)              0.00       0.50
+  cd_r_reg_5_/CP (DFQD4)                   0.00       0.50 r
+  library setup time                      -0.05       0.45
+  data required time                                  0.45
   -----------------------------------------------------------
-  (Path is unconstrained)
+  data required time                                  0.45
+  data arrival time                                  -0.45
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
 
 
 1

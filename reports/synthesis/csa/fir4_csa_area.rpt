@@ -3,7 +3,7 @@
 Report : area
 Design : fir4_csa
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 22:56:05 2026
+Date   : Sat Dec 12 23:28:14 2026
 ****************************************
 
 Information: Updating design information... (UID-85)
@@ -12,20 +12,20 @@ Library(s) Used:
     tcbn65gpluswc (File: /home/linux/ieng6/ECE260A_FA26_001/public/lab3_setup/libraries/db/tcbn65gpluswc.db)
 
 Number of ports:                           36
-Number of nets:                           281
-Number of cells:                          218
-Number of combinational cells:            136
+Number of nets:                           713
+Number of cells:                          695
+Number of combinational cells:            613
 Number of sequential cells:                82
 Number of macros/black boxes:               0
-Number of buf/inv:                          2
-Number of references:                      10
+Number of buf/inv:                        197
+Number of references:                      60
 
-Combinational area:                597.600007
-Buf/Inv area:                        2.160000
-Noncombinational area:             560.880013
+Combinational area:               1289.160018
+Buf/Inv area:                      226.800009
+Noncombinational area:             643.319987
 Macro/Black Box area:                0.000000
 Net Interconnect area:      undefined  (Wire load has zero net area)
 
-Total cell area:                  1158.480020
+Total cell area:                  1932.480005
 Total area:                 undefined
 1

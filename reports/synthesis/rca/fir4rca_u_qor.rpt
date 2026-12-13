@@ -3,7 +3,7 @@
 Report : qor
 Design : fir4rca_u
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 22:45:38 2026
+Date   : Sat Dec 12 23:27:34 2026
 ****************************************
 
 
@@ -63,12 +63,12 @@ Date   : Sat Dec 12 22:45:38 2026
 
   Compile CPU Statistics
   -----------------------------------------
-  Resource Sharing:                    0.08
-  Logic Optimization:                  6.31
-  Mapping Optimization:               87.45
+  Resource Sharing:                    0.10
+  Logic Optimization:                  6.33
+  Mapping Optimization:               87.74
   -----------------------------------------
-  Overall Compile Time:              102.54
-  Overall Compile Wall Clock Time:   103.02
+  Overall Compile Time:              103.05
+  Overall Compile Wall Clock Time:   103.54
 
   --------------------------------------------------------------------
 

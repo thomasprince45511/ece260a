@@ -1,5 +1,4 @@
 Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
-Warning: There is no defined clock in the design. (PWR-80)
 Warning: Design has unannotated primary inputs. (PWR-414)
 Warning: Design has unannotated sequential cell outputs. (PWR-415)
  
@@ -8,7 +7,7 @@ Report : power
         -analysis_effort low
 Design : fir4_csa
 Version: Q-2019.12-SP5-3
-Date   : Sat Dec 12 22:56:05 2026
+Date   : Sat Dec 12 23:28:15 2026
 ****************************************
 
 
@@ -34,14 +33,13 @@ Power-specific unit information :
     Leakage Power Units = 1nW
 
 
-  Cell Internal Power  =  42.4769 uW   (86%)
-  Net Switching Power  =   7.1850 uW   (14%)
+  Cell Internal Power  =   1.4485 mW   (84%)
+  Net Switching Power  = 282.8428 uW   (16%)
                          ---------
-Total Dynamic Power    =  49.6619 uW  (100%)
+Total Dynamic Power    =   1.7314 mW  (100%)
 
-Cell Leakage Power     =  10.2464 uW
+Cell Leakage Power     =  19.9906 uW
 
-Information: report_power power group summary does not include estimated clock tree power. (PWR-789)
 
                  Internal         Switching           Leakage            Total
 Power Group      Power            Power               Power              Power   (   %    )  Attrs
@@ -50,9 +48,9 @@ io_pad             0.0000            0.0000            0.0000            0.0000 
 memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
 black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
 clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
-register           0.0000            0.0000            0.0000            0.0000  (   0.00%)
-sequential     3.4598e-02        3.8182e-03        4.5415e+03        4.2957e-02  (  71.70%)
-combinational  7.8794e-03        3.3668e-03        5.7049e+03        1.6951e-02  (  28.30%)
+register           1.2665            0.1595        7.5493e+03            1.4336  (  81.86%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.1820            0.1233        1.2441e+04            0.3178  (  18.14%)
 --------------------------------------------------------------------------------------------------
-Total          4.2477e-02 mW     7.1850e-03 mW     1.0246e+04 nW     5.9908e-02 mW
+Total              1.4485 mW         0.2828 mW     1.9991e+04 nW         1.7514 mW
 1
