@@ -1,0 +1,110 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : fir4_csa
+Version: Q-2019.12-SP5-3
+Date   : Sat Dec 12 22:56:05 2026
+****************************************
+
+Operating Conditions: WCCOM   Library: tcbn65gpluswc
+Wire Load Model Mode: segmented
+
+  Startpoint: s_reg_17_ (rising edge-triggered flip-flop)
+  Endpoint: s[17] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fir4_csa           ZeroWireload          tcbn65gpluswc
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  s_reg_17_/CP (DFQD1)                     0.00       0.00 r
+  s_reg_17_/Q (DFQD1)                      0.32       0.32 r
+  s[17] (out)                              0.00       0.32 r
+  data arrival time                                   0.32
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+  Startpoint: s_reg_16_ (rising edge-triggered flip-flop)
+  Endpoint: s[16] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fir4_csa           ZeroWireload          tcbn65gpluswc
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  s_reg_16_/CP (DFQD1)                     0.00       0.00 r
+  s_reg_16_/Q (DFQD1)                      0.32       0.32 r
+  s[16] (out)                              0.00       0.32 r
+  data arrival time                                   0.32
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+  Startpoint: s_reg_15_ (rising edge-triggered flip-flop)
+  Endpoint: s[15] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fir4_csa           ZeroWireload          tcbn65gpluswc
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  s_reg_15_/CP (DFQD1)                     0.00       0.00 r
+  s_reg_15_/Q (DFQD1)                      0.32       0.32 r
+  s[15] (out)                              0.00       0.32 r
+  data arrival time                                   0.32
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+  Startpoint: s_reg_14_ (rising edge-triggered flip-flop)
+  Endpoint: s[14] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fir4_csa           ZeroWireload          tcbn65gpluswc
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  s_reg_14_/CP (DFQD1)                     0.00       0.00 r
+  s_reg_14_/Q (DFQD1)                      0.32       0.32 r
+  s[14] (out)                              0.00       0.32 r
+  data arrival time                                   0.32
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+  Startpoint: s_reg_13_ (rising edge-triggered flip-flop)
+  Endpoint: s[13] (output port)
+  Path Group: (none)
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fir4_csa           ZeroWireload          tcbn65gpluswc
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  s_reg_13_/CP (DFQD1)                     0.00       0.00 r
+  s_reg_13_/Q (DFQD1)                      0.32       0.32 r
+  s[13] (out)                              0.00       0.32 r
+  data arrival time                                   0.32
+  -----------------------------------------------------------
+  (Path is unconstrained)
+
+
+1
